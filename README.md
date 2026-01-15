@@ -15,4 +15,4 @@ A modern, responsive Admin Dashboard built with **React, Vite, and Recharts**.
 - CSS Modules (Clean Styling)
 
 ## 🌐 Live Demo
-[Paste your Netlify Link Here]
+https://dp-admin-dashboardd.netlify.app/
